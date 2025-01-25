@@ -1,3 +1,4 @@
+Dentro da "lib" crie a seguinte estrutura de arquivos e pastas
 ``` 
 Directory structure :
 
