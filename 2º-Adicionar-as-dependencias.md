@@ -1,4 +1,4 @@
-* Use os comandos no terminal um a um:
+#### Use os comandos no terminal. OBS: confirme de estar dentro da pasta do projeto e um a um rode os seguintes comandos:
 
 ```
 flutter pub add firebase_core
