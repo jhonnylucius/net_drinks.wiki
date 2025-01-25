@@ -58,3 +58,7 @@ npm install -g firebase-tools
 **Uso básico do firebase-tools**
 
 Agora você instalou o firebase-tools
+
+**Dicas:**
+
+- Leia a documentação oficial do Firebase Tools: [![Documentação](https://www.google.com/url?sa=E&q=https%3A%2F%2Ffirebase.google.com%2Fdocs%2Fcli)](https://firebase.google.com/docs/cli/?hl=pt&authuser=0&_gl=1*15vv8mh*_ga*MTMzNDM1NTUyMy4xNzM3NzM3ODk5*_ga_CW55HF8NVT*MTczNzgxODgxMS4zLjEuMTczNzgxOTA1Ny4xOC4wLjA.)
