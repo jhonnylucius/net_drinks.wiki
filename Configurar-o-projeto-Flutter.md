@@ -12,4 +12,4 @@
 
 #### obs: não pode ser o mesmo nome da pasta aberta inicialmente na IDE: se a pasta chama-se netdrins, o projeto pode ser por exemplo: app_netdrinks
 
-### Flutter cria o app baásico com toda a estrutura de pastas e arquivos(você pode incluir a licença pelo giut hub depois e fazer git pull para puxar ela para sua máquina)
+### Flutter cria o app baásico com toda a estrutura de pastas e arquivos(você pode incluir a licença pelo github depois e fazer git pull para puxar ela para sua máquina)
