@@ -12,4 +12,4 @@
 
 #### obs: não pode ser o mesmo nome da pasta aberta inicialmente na IDE: se a pasta chama-se netdrinks, o projeto pode ser por exemplo: app_netdrinks
 
-### Flutter cria o app básico com toda a estrutura de pastas e arquivos(você pode incluir a licença pelo github depois e fazer git pull para puxar ela para sua máquina)
+### Flutter cria o app básico com toda a estrutura de pastas e arquivos(você pode incluir a licença pelo github depois e fazer git pull para puxar ela para sua máquina), para testar entre na pasta do aplicativo e no terminal de o comando "flutter run" escolha seu navegador pagração para abrir ou um emulador ou ainda seu prório celular. Vai depender de quais vão esta disponíveis.
