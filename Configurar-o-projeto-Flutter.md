@@ -1,5 +1,5 @@
 1º crie um repositório no Github sem readme e nem gitignore ou licença(vc vai incluir depois, o restante o flutter vai criar pra vc automáticamente.
- * Estre no menu repositórios e clique em "New" e de um nome a ela que reflita seu projeto
+ * Estre no menu repositórios e clique em "New" e de um nome a ele que reflita seu projeto
 
 2º Abra sua IDE e clone o repositório e o abra na Sua IDE, não terá nada nele, nenhum arqruivo.
   * No VSCode use o atalho = ctrl + shif + p , e escolha a opção "Git: clonar" e clone o repositorio que você criou para o projeto no github
