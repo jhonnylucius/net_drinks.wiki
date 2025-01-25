@@ -1,4 +1,4 @@
-1º criei um repositório no Github sem readme e nem gitignore ou licença(vc vai incluir depois, o restante o flutter criar pra vc automáticamente.
+1º crie um repositório no Github sem readme e nem gitignore ou licença(vc vai incluir depois, o restante o flutter criar pra vc automáticamente.
  * Estre no menu repositórios e clique em "New" e de um nome a ela que reflita seu projeto
 
 2º Abra sua IDE e clone o repositório e o abra na Sua IDE, não terá nada nele, nenhum arqruivo.
