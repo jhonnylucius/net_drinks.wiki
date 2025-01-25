@@ -7,7 +7,9 @@
 3º Abra o terminal e faça o seguinte comando 
 
 ```
- flutter create <nome-do projeto> --platafmors:android,web
+ flutter create <nome-do projeto> --platfmors:android,web
 ```
+
+#### obs: não pode ser o mesmo nome da pasta aberta inicialmente na IDE: se a pasta chama-se netdrins, o projeto pode ser por exemplo: app_netdrinks
 
 ### Flutter cria o app baásico com toda a estrutura de pastas e arqruivos(você pode incluir a licença pelo giut hub depois e fazer git pull para puxar ela para sua máquina)
